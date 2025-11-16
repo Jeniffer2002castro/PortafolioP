@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portafolio Personal</title>
+    <link rel="icon" href="portafolio.jpg" type="image/png" />
+</head>
+
+<body>
+    <!-- Encabezado principal con nombre, frase y foto -->
+    <header>
+        <h1>Jenniffer Carolina Castro Arana</h1>
+        <p>"Para ser el mejor, práctica como si fueras el peor"</p>
+        <img src="jeniffer.jpg" alt="Jenniffer Castro" width="300" height="350" />
+    </header>
+
+    <!-- Barra de navegación -->
+    <nav>
+        <a href="#sobremi">Sobre mí</a>
+        <a href="#interesesylogros">Intereses y logros</a>
+        <a href="#tablahabilidades">Tabla de habilidades</a>
+        <a href="#multimedia">Multimedia</a>
+        <a href="#formulario">Formulario</a>
+        <a href="#piepagina">Pie de página</a>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main>
+
+        <!-- Sección Sobre mí -->
+        <section id="sobremi">
+            <h2>Sobre Mí</h2>
+            <p> Hola, soy <strong>Jenniffer Carolina Castro Arana</strong>, desde que comencé mi formación, he desarrollado un interés y pasión por la tecnología. Me encanta enfrentar problemas y encontrar soluciones creativas a problemas que pueden llegar a ser complejos. A lo largo de mis estudios, he tenido la oportunidad de participar en diversos proyectos académicos donde he aplicado mis conocimientos en programación y otras asignaturas que van ligadas a la carrera. <em>Cada uno de estos proyectos me ha permitido experimentar nuevas vivencias, y he aprendido la importancia del trabajo en equipo y la colaboración</em>. Además de mi rendimiento académico, puedo corroborar que estas experiencias me han permitido conectar con otros compañeros que comparten mis intereses. También creo firmemente en la importancia de contribuir a la comunidad. Por eso, suelo utilizar mis habilidades para hacer una diferencia en la vida de los demás. <mark>Para mí, la tecnología es una herramienta versátil que debe ser utilizada para el bien común, y estoy comprometida a utilizar mis conocimientos para lograrlo.</mark> Estoy emocionada por lo que el futuro me depara en el campo de la ingeniería en sistemas y espero poder seguir creciendo y aprendiendo en esta apasionante disciplina. </p>
+        </section>
+
+        <!-- Sección Intereses y Logros -->
+        <section id="interesesylogros">
+            <h2>Intereses y Logros</h2>
+
+            <!-- Lista de intereses -->
+            <h3>Intereses</h3>
+            <ul type="circle">
+                <li><strong>Tecnología:</strong> Desarrollar proyectos web que fortalezcan mis habilidades digitales.</li>
+                <li><strong>Aprendizaje continuo:</strong> Completar cursos y actividades que amplíen mis conocimientos.</li>
+                <li><strong>Comunicación efectiva:</strong> Realizar presentaciones claras y bien estructuradas.</li>
+                <li><strong>Organización personal:</strong> Gestionar mi tiempo y cumplir responsabilidades puntualmente.</li>
+                <li><strong>Resolución de problemas:</strong> Encontrar soluciones creativas y eficientes en proyectos prácticos.</li>
+            </ul>
+
+            <!-- Lista de logros -->
+            <h3>Logros</h3>
+            <ol type="A">
+                <li>Desarrollé proyectos web para prácticas académicas.</li>
+                <li>Completé cursos y actividades de formación en línea.</li>
+                <li>Realicé exposiciones claras y bien estructuradas en clases.</li>
+                <li>Mantuve un buen manejo del tiempo para cumplir tareas.</li>
+                <li>Resolví desafíos prácticos aplicando ideas creativas.</li>
+            </ol>
+        </section>
+
+        <!-- Sección Tabla de Habilidades -->
+        <section id="tablahabilidades">
+            <h2>Tabla de Habilidades Interpersonales</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Habilidad</th>
+                        <th>Descripción</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Comunicación efectiva</td>
+                        <td>Expresar ideas con claridad y escuchar activamente a los demás.</td>
+                    </tr>
+                    <tr>
+                        <td>Empatía</td>
+                        <td>Comprender emociones y perspectivas ajenas.</td>
+                    </tr>
+                    <tr>
+                        <td>Trabajo en equipo</td>
+                        <td>Colaborar para alcanzar objetivos comunes de forma positiva.</td>
+                    </tr>
+                    <tr>
+                        <td>Resolución de conflictos</td>
+                        <td>Manejar desacuerdos buscando soluciones respetuosas.</td>
+                    </tr>
+                    <tr>
+                        <td>Adaptabilidad</td>
+                        <td>Ajustarse a cambios, nuevas tareas o entornos sin dificultad.</td>
+                    </tr>
+                    <tr>
+                        <td>Asertividad</td>
+                        <td>Expresar necesidades y opiniones con respeto y seguridad.</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="2">Habilidades interpersonales fundamentales para una buena convivencia.</td>
+                        <!-- colspan permite que una celda abarque varias columnas en la misma fila -->
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <!-- Sección Multimedia -->
+        <section id="multimedia">
+            <h2>Multimedia</h2>
+
+            <!-- Audio -->
+            <h3>Audio</h3>
+            <audio controls>
+                <source src="vacalola.mp3" type="audio/mpeg" />
+            </audio>
+
+            <!-- Video -->
+            <h3>Video</h3>
+            <video width="400" controls loop muted poster="vacalola.jpg">
+                <source src="vacalola.mp4" type="video/mp4" />
+            </video>
+        </section>
+
+        <!-- Sección Formulario de Contacto -->
+        <section id="formulario">
+            <h2>Formulario de Contacto</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Formulario de Contacto</legend>
+
+                    <!-- Nombre -->
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required minlength="3" maxlength="50" />
+                    <br><br>
+
+                    <!-- Correo -->
+                    <label for="correo">Correo:</label>
+                    <input type="email" id="correo" name="correo" required />
+                    <br><br>
+
+                    <!-- Edad -->
+                    <label for="edad">Edad:</label>
+                    <input type="number" id="edad" name="edad" min="1" max="120" required />
+                    <br><br>
+
+                    <!-- Género con radio por defecto -->
+                    <label>Género:</label><br>
+                    <input type="radio" id="masculino" name="genero" value="masculino" checked required />
+                    <label for="masculino">Masculino</label><br>
+
+                    <input type="radio" id="femenino" name="genero" value="femenino" />
+                    <label for="femenino">Femenino</label><br>
+
+                    <input type="radio" id="otro" name="genero" value="otro" />
+                    <label for="otro">Otro</label>
+                    <br><br>
+
+                    <!-- Intereses -->
+                    <label>Intereses:</label><br>
+                    <input type="checkbox" id="musica" name="intereses" value="musica" />
+                    <label for="musica">Música</label><br>
+
+                    <input type="checkbox" id="deporte" name="intereses" value="deporte" />
+                    <label for="deporte">Deporte</label><br>
+
+                    <input type="checkbox" id="lectura" name="intereses" value="lectura" />
+                    <label for="lectura">Lectura</label>
+                    <br><br>
+
+                    <!-- Comentarios (ahora input tipo text) -->
+                    <label for="comentarios">Comentarios:</label>
+                    <input type="text" id="comentarios" name="comentarios" maxlength="300" required />
+                    <br><br>
+
+                    <!-- Botón enviar -->
+                    <button type="submit">Enviar</button>
+
+                </fieldset>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer id="piepagina">
+        <p>&copy; 2025 Todos los derechos reservados</p>
+        <h4>Redes Sociales</h4>
+        <a href="https://www.facebook.com/share/1Es3dzz8dS/?mibextid=wwXIfr">Facebook</a>
+    </footer>
+</body>
+</html>
